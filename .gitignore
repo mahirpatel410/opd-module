@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.angular/
+target/
+.vscode/*
+!.vscode/extensions.json
